@@ -1,0 +1,146 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+}
+.titulo {
+    color: rgb(255, 255, 255);
+    padding: 1%;
+    height: auto;
+    position: absolute;
+    top: 5%;
+    margin-left: 40%;
+    font-size: 20px;
+       border: 2px solid transparent; /* Borda invisível, necessária para o efeito */
+  box-shadow: 0 0 10px 5px rgb(255, 255, 255); /* Efeito fluorescente */
+}
+.texto {
+  color: white;
+  margin-top: 20%;
+  background-color: #c9b715;
+  text-align: center;
+  border-radius: 10px;
+  padding: 15px;
+}
+.foto {
+ position: absolute;
+  top: 800px;
+  margin-left: 30%;
+     border: 2px solid transparent; /* Borda invisível, necessária para o efeito */
+  box-shadow: 0 0 10px 5px rgb(255, 255, 255); /* Efeito fluorescente */
+}
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 9rem; /* espaçamento entre os links */
+  margin-left: 39%;
+  position: absolute;
+  top: 30%;
+}
+.menu li a {
+  text-decoration: none;
+  color: rgb(255, 255, 255); /* cor do texto dos links */
+  font-size: 1rem;
+  border: none; /* remove a borda */
+  background: transparent; /* fundo transparente */
+}
+
+.menu li a:hover {
+  color: #ccc; /* cor ao passar o mouse */
+}
+
+
+
+
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      margin-top: 800px;
+    }
+    .product {
+      background: #c9b715;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+    .product p {
+      margin: 5px 0;
+    }
+    .product button {
+      background-color: #4CAF50;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    .product button:hover {
+      background-color: #45a049;
+    }
+        
+
+
+
+
+
+ .contato {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    position:absolute;
+    top: 1000px;
+    left: 38%;
+  }
+
+  .contato h2 {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+
+  .contato p {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 20px;
+  }
+
+  .botao-contato {
+    background-color: #c9b715; /* vermelho vivo */
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    display: inline-block;
+    transition: background 0.3s;
+  }
+
+  .botao-contato:hover {
+    background-color: #c62828;
+  }
+  footer {
+  background-color: #000000;
+  color: #fceded;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+  margin-top: 400px;
+  }
